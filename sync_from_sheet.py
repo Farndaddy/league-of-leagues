@@ -150,7 +150,7 @@ def build_2027():
         cells = []
         for t in teams:
             raw = row[t["col"]].strip() if t["col"] < len(row) else ''
-            if not raw:
+            if not re.search(r'[A-Za-z]', raw):   # empty or a stray mark like ` or - : no owner
                 cells.append(None); continue
             init = label_to_initials(raw, teams)
             if not init: unresolved.append("LABEL:" + raw)

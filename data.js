@@ -1,9 +1,9 @@
 // League of Leagues - Auto-generated data file
-// Updated: November 20, 2026 at 04:42 PM
+// Updated: November 29, 2026 at 04:52 AM
 // DO NOT EDIT - run sync_from_sheet.py to regenerate
 
 window.LIVE_DATA = {
- "updated": "2026-11-20T16:42:09.860410",
+ "updated": "2026-11-29T04:52:10.816448",
  "rawStandings": null,
  "rawTrades": null,
  "rawDrafts": {
@@ -20508,7 +20508,14 @@ window.LIVE_DATA = {
      "round": 12,
      "dir": "<---",
      "picks": [
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "MoviePoop - C&M",
+       "is_traded": true,
+       "traded_to": "C&M"
+      },
       null,
       null,
       null,
@@ -20536,10 +20543,24 @@ window.LIVE_DATA = {
       },
       null,
       null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "MoviePoop - C&M",
+       "is_traded": true,
+       "traded_to": "C&M"
+      },
       null,
       null,
-      null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "MoviePoop - C&M",
+       "is_traded": true,
+       "traded_to": "C&M"
+      },
       null,
       null,
       null,
@@ -20585,7 +20606,14 @@ window.LIVE_DATA = {
        "is_traded": true,
        "traded_to": "MJ"
       },
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Thanos - Moses",
+       "is_traded": true,
+       "traded_to": "MJ"
+      },
       null,
       null,
       null,
@@ -20655,7 +20683,14 @@ window.LIVE_DATA = {
       null,
       null,
       null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Dawg Pound - Connor",
+       "is_traded": true,
+       "traded_to": "CT"
+      },
       null,
       null,
       null
@@ -20671,14 +20706,21 @@ window.LIVE_DATA = {
        "player": null,
        "sport": null,
        "color": "FF9900",
-       "owned_by": "Turbo Team - Jon",
+       "owned_by": "Eminent Domain - De",
        "is_traded": true,
-       "traded_to": "JL"
+       "traded_to": "De"
       },
       null,
       null,
       null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "MoviePoop - C&M",
+       "is_traded": true,
+       "traded_to": "C&M"
+      },
       null,
       {
        "player": null,
@@ -20711,7 +20753,14 @@ window.LIVE_DATA = {
       null,
       null,
       null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Turbo Team - Jon",
+       "is_traded": true,
+       "traded_to": "JL"
+      },
       {
        "player": null,
        "sport": null,
@@ -20800,7 +20849,14 @@ window.LIVE_DATA = {
       },
       null,
       null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Dawg Pound - Connor",
+       "is_traded": true,
+       "traded_to": "CT"
+      },
       {
        "player": null,
        "sport": null,
@@ -20825,7 +20881,14 @@ window.LIVE_DATA = {
       null,
       null,
       null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Dawg Pound - Connor",
+       "is_traded": true,
+       "traded_to": "CT"
+      },
       {
        "player": null,
        "sport": null,
@@ -20836,7 +20899,14 @@ window.LIVE_DATA = {
       },
       null,
       null,
-      null
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Turbo Team - Jon",
+       "is_traded": true,
+       "traded_to": "JL"
+      }
      ]
     },
     {
@@ -20857,7 +20927,14 @@ window.LIVE_DATA = {
       null,
       null,
       null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Champ - Crump",
+       "is_traded": true,
+       "traded_to": "CC"
+      },
       {
        "player": null,
        "sport": null,
@@ -22889,7 +22966,7 @@ window.LIVE_DATA = {
    "side_a": {
     "owner": "Farnia Ghavami",
     "team": "Triple Threat Sports",
-    "players": "TBD",
+    "players": "Javon Small (NBA)\nK. Jacucionas (NBA)\nRui Hachimura (NBA)",
     "picks": "5th Round (Triple Threats)\n7th Round\n14th Round"
    },
    "side_b": {
@@ -22897,6 +22974,101 @@ window.LIVE_DATA = {
     "team": "2 Guys No Cups",
     "players": "Pascal Siakam (NBA)\nMikal Bridges (NBA)\nSadiq Bey (NBA)",
     "picks": "22nd Round\n24th Round\n26th Round"
+   }
+  },
+  {
+   "num": 13,
+   "date": "11/20/2026",
+   "season": "2026-27",
+   "sport": "NBA",
+   "context": "2026-27 NBA",
+   "side_a": {
+    "owner": "Casey & Mark",
+    "team": "MoviePoopShoot",
+    "players": "Naz Reid (NBA)",
+    "picks": "19th Round"
+   },
+   "side_b": {
+    "owner": "Jon Love",
+    "team": "Turbo Team",
+    "players": "Will Richard (NBA)",
+    "picks": "12th Round"
+   }
+  },
+  {
+   "num": 14,
+   "date": "11/25/2026",
+   "season": "2026-27",
+   "sport": "NFL",
+   "context": "2026 NFL",
+   "side_a": {
+    "owner": "Casey & Mark",
+    "team": "MoviePoopShoot",
+    "players": "Trevor Lawrence (NFL\nJameson Williams (NFL)",
+    "picks": "22nd Round\n23rd Round"
+   },
+   "side_b": {
+    "owner": "Connor Thinnes",
+    "team": "Dawg Pound",
+    "players": "Chris Goodwin Jr. (NFL)\nKalif Raymond (NFL)",
+    "picks": "13th Round\n18th Round"
+   }
+  },
+  {
+   "num": 15,
+   "date": "11/25/2026",
+   "season": "2026-27",
+   "sport": "NFL",
+   "context": "2026 NFL",
+   "side_a": {
+    "owner": "Chris Crump",
+    "team": "CHAMP",
+    "players": "Pat Freiermuth (NFL)",
+    "picks": "13th Round"
+   },
+   "side_b": {
+    "owner": "Casey & Mark",
+    "team": "MoviePoopShoot",
+    "players": "Travis Kelce (NFL)",
+    "picks": "24th Round"
+   }
+  },
+  {
+   "num": 16,
+   "date": "11/26/2026",
+   "season": "2026-27",
+   "sport": "NFL",
+   "context": "2026 NFL",
+   "side_a": {
+    "owner": "De Smith",
+    "team": "Eminent Domain",
+    "players": "Vikings Defense (NFL)",
+    "picks": "23rd Round"
+   },
+   "side_b": {
+    "owner": "Jon Love",
+    "team": "Turbo Team",
+    "players": "DeMario Douglas (NFL)",
+    "picks": "18th Round (from Weller)"
+   }
+  },
+  {
+   "num": 17,
+   "date": "11/28/2026",
+   "season": "2026-27",
+   "sport": "NFL",
+   "context": "2026 NFL",
+   "side_a": {
+    "owner": "Connor Thinnes",
+    "team": "Dawg Pound",
+    "players": "Justin Herbert (NFL)\nDeshaun Watson (NFL)",
+    "picks": "14th Round"
+   },
+   "side_b": {
+    "owner": "Moses Joseph",
+    "team": "Thanos",
+    "players": "KC Concepcion (NFL)\nMike Washington Jr. (NFL)",
+    "picks": "17th Round"
    }
   },
   {
