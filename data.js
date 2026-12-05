@@ -1,9 +1,9 @@
 // League of Leagues - Auto-generated data file
-// Updated: November 29, 2026 at 04:52 AM
+// Updated: December 05, 2026 at 06:20 PM
 // DO NOT EDIT - run sync_from_sheet.py to regenerate
 
 window.LIVE_DATA = {
- "updated": "2026-11-29T04:52:10.816448",
+ "updated": "2026-12-05T18:20:31.768770",
  "rawStandings": null,
  "rawTrades": null,
  "rawDrafts": {
@@ -20398,14 +20398,7 @@ window.LIVE_DATA = {
        "traded_to": "JL"
       },
       null,
-      {
-       "player": null,
-       "sport": null,
-       "color": "FF9900",
-       "owned_by": "Thanos - Moses",
-       "is_traded": true,
-       "traded_to": "MJ"
-      },
+      null,
       null,
       null,
       null,
@@ -20722,14 +20715,7 @@ window.LIVE_DATA = {
        "traded_to": "C&M"
       },
       null,
-      {
-       "player": null,
-       "sport": null,
-       "color": "FF9900",
-       "owned_by": "Triple Threat - Farnia",
-       "is_traded": true,
-       "traded_to": "FG"
-      },
+      null,
       null,
       null,
       null
@@ -20793,7 +20779,14 @@ window.LIVE_DATA = {
       null,
       null,
       null,
-      null,
+      {
+       "player": null,
+       "sport": null,
+       "color": "FF9900",
+       "owned_by": "Triple Threat - Farnia",
+       "is_traded": true,
+       "traded_to": "FG"
+      },
       null,
       null,
       null
@@ -23069,6 +23062,44 @@ window.LIVE_DATA = {
     "team": "Thanos",
     "players": "KC Concepcion (NFL)\nMike Washington Jr. (NFL)",
     "picks": "17th Round"
+   }
+  },
+  {
+   "num": 18,
+   "date": "11/28/2026",
+   "season": "2026-27",
+   "sport": "NFL",
+   "context": "2026 NFL",
+   "side_a": {
+    "owner": "Farnia Ghavami",
+    "team": "Triple Threat Sports",
+    "players": "Courtland Sutton (NFL)",
+    "picks": "18th Round"
+   },
+   "side_b": {
+    "owner": "Moses Joseph",
+    "team": "Thanos",
+    "players": "Denzel Boston (NFL)",
+    "picks": "20th Round"
+   }
+  },
+  {
+   "num": 19,
+   "date": "12/3/2026",
+   "season": "2026-27",
+   "sport": "NFL",
+   "context": "2026 NFL (post-deadline)",
+   "side_a": {
+    "owner": "Farnia Ghavami",
+    "team": "Triple Threat Sports",
+    "players": "Kenneth Walker (NFL) *off-season deferred",
+    "picks": "18th Round"
+   },
+   "side_b": {
+    "owner": "Moses Joseph",
+    "team": "Thanos",
+    "players": "Cam Schlittler (MLB)\nRandy Arozarena (MLB)",
+    "picks": "8th Round"
    }
   },
   {
